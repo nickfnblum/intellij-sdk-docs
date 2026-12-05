@@ -6,6 +6,7 @@
 
 | Release Name | Channel | Release Date | Version | IntelliJ IDEA Version |
 |--------------|:-------:|--------------|---------|-----------------------|
+| Stingray 1 &#124; 2026.3.1 Canary 5 | ![Canary][canary] | December 3, 2026 | **2026.3.1.5**<p>AI-263.7307.200.2631.17104177</p> | **2026.3**<p>263.7307.200</p> |
 | Stingray 1 &#124; 2026.3.1 Canary 4 | ![Canary][canary] | November 26, 2026 | **2026.3.1.4**<p>AI-263.7307.200.2631.17046397</p> | **2026.3**<p>263.7307.200</p> |
 | Stingray 1 &#124; 2026.3.1 Canary 3 | ![Canary][canary] | November 24, 2026 | **2026.3.1.3**<p>AI-263.7307.200.2631.17021371</p> | **2026.3**<p>263.7307.200</p> |
 | Stingray 1 &#124; 2026.3.1 Canary 2 | ![Canary][canary] | November 20, 2026 | **2026.3.1.2**<p>AI-263.7307.200.2631.16977666</p> | **2026.3**<p>263.7307.200</p> |
@@ -783,11 +784,11 @@
 
 | Release Name | Channel | Release Date | Version | IntelliJ IDEA Version |
 |--------------|:-------:|--------------|---------|-----------------------|
+| Stingray 1 &#124; 2026.3.1 Canary 5 | ![Canary][canary] | December 3, 2026 | **2026.3.1.5**<p>AI-263.7307.200.2631.17104177</p> | **2026.3**<p>263.7307.200</p> |
 | Stingray 1 &#124; 2026.3.1 Canary 4 | ![Canary][canary] | November 26, 2026 | **2026.3.1.4**<p>AI-263.7307.200.2631.17046397</p> | **2026.3**<p>263.7307.200</p> |
 | Stingray 1 &#124; 2026.3.1 Canary 3 | ![Canary][canary] | November 24, 2026 | **2026.3.1.3**<p>AI-263.7307.200.2631.17021371</p> | **2026.3**<p>263.7307.200</p> |
 | Rabbit 3 &#124; 2026.2.3 RC 2 | ![RC][rc] | November 24, 2026 | **2026.2.3.5**<p>AI-262.10968.63.2623.17021952</p> | **2026.2.3**<p>262.10968.63</p> |
 | Rabbit 2 &#124; 2026.2.2 Patch 3 | ![Patch][patch] | November 25, 2026 | **2026.2.2.11**<p>AI-262.10968.63.2622.17032966</p> | **2026.2.3**<p>262.10968.63</p> |
-| Rabbit 2 &#124; 2026.2.2 Patch 2 | ![Patch][patch] | November 20, 2026 | **2026.2.2.10**<p>AI-262.10968.63.2622.16975389</p> | **2026.2.3**<p>262.10968.63</p> |
 
 [release]: https://img.shields.io/badge/-Release-blue?style=flat-square
 [patch]: https://img.shields.io/badge/-Patch-orange?style=flat-square
